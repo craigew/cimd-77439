@@ -1,0 +1,9 @@
+{
+  "client_id": "https://craigew.github.io/cimd-77439/client-shopapp.json",
+  "client_name": "cimd-77439-diag",
+  "redirect_uris": ["http://127.0.0.1:8787/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid email"
+}
