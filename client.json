@@ -1,0 +1,13 @@
+{
+  "client_id": "https://craigew.github.io/cimd-77439/client.json",
+  "client_name": "billfodl-mcp-probe-77439",
+  "redirect_uris": [
+    "http://127.0.0.1:8787/callback",
+    "https://craigew.github.io/cimd-77439/cb"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://craigew.github.io/cimd-77439/jwks.json",
+  "scope": "openid email customer-account-mcp-api:full"
+}
