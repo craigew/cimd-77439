@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "cimd-77439-1",
+   "n": "kHxxvzbAbwrysmGYf0Z2ac9r5zQ764JK_7clZG5Zw_dIeb_SoX7xG19EnM6EXmBiLmt14shI5lv6gkyaXdxanCkS1DsajjVHG2GEJjSpoAWLs_CZYL6bChHtVKLgPbGsEWFYxcRX5WikpACTk6Tl-Tq6OLvZ8GbT4z4MC86FZdTX3_m9J4yNiVTIeuE9kdSkP5ssC1V3UYjYRXmNls9P-zlNTokb55I-cN8CMEXNFY8t6RCEoojfEqjr2FAEhrTnHVojI-1KfezJJmzwCpFjgs63stTRpAzFBMEDB9vHHy6j5u2Dz9ZfRMRRemPeBThe5Z4A0Y5JkATWMmq5G1TZuQ",
+   "e": "AQAB"
+  }
+ ]
+}
